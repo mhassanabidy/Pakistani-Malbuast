@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8" />
+ <title>باكستاني ملبوسات</title>
+ <style>
+  footer,
+footer::before,
+footer::after,
+.footer,
+.footer::before,
+.footer::after {
+  border: none !important;
+}
+
+  #scrollTopBtn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: black;
+  color: gold;
+  font-size: 22px;
+  border: none;
+  cursor: pointer;
+  z-index: 999999;
+  display: block;
+}
+
+  #scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #1b1b1b;
+  color: #c2a15a;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s;
+  z-index: 999;
+}
+
+#scrollTopBtn:hover {
+  background: #c2a15a;
+  color: #000;
+  transform: translateY(-4px);
+}
+
+  .contact-box a {
+  color: #1a1a1a;              /* لون أسود راقي */
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 1px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.contact-box a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background: #c2a15a;        /* ذهبي ناعم */
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s ease;
+}
+
+.contact-box a:hover {
+  color: #c2a15a;              /* ذهبي عند المرور */
+}
+
+.contact-box a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+  .contact-link {
+  text-decoration: none;
+  color: #1a1a1a;          /* لون داكن راقي */
+  font-weight: 500;
+  letter-spacing: 1px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.contact-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background: rgba(184,155,94,0.6); /* ذهبي ناعم */
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s ease;
+}
+
+.contact-link:hover {
+  color: #b89b5e;          /* ذهبي عند المرور */
+}
+
+.contact-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+  .product {
+  border: 1px solid #eee;
+}
+
+  .product img {
+  transition: transform 0.6s ease;
+}
+
+.product:hover img {
+  transform: scale(1.04);
+}
+ٍ
+  body {
+  background: var(--bg-soft);
+}
+
+  :root {
+  --dark: #0f0f0f;
+  --gold: #c2a15a;
+  --gray: #777;
+  --bg-soft: #fafafa;
+}
+
+  .product {
+  transition: all 0.4s ease;
+}
+
+.product:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.08);
+}
+
+  header {
+  border-bottom: 1px solid #eee;
+}
+
+h1 {
+  font-weight: 600;
+}
+
+.tagline {
+  text-transform: uppercase;
+}
+
+:root {
+  --dark: #111;
+  --gold: #b89b5e;
+}
+
+body {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  background: #fff;
+  color: #111;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+  position: relative;
+}
+
+.lang-switch {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
+
+.lang-switch button {
+  background: none;
+  border: none;
+  margin-left: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
+
+.lang-switch button:hover {
+  color: var(--gold);
+}
+
+.section-title {
+  font-size: 38px;
+  letter-spacing: 3px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 60px;
+}
+
+.product {
+  background: #fff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.buy-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 30px;
+  border: 1px solid #111;
+  text-decoration: none;
+  color: #111;
+  letter-spacing: 2px;
+}
+
+.buy-btn:hover {
+  background: #111;
+  color: #fff;
+}
+</style>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    
+    .logo {
+  position: absolute;
+  top: 25px;
+  left: 30px;
+}
+
+.logo img {
+  height: 60px;
+  object-fit: contain;
+}
+
+    .product h3 {
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.product {
+  padding-bottom: 35px;
+}
+
+    section {
+  border-bottom: 1px solid #eaeaea;
+}
+
+    .buy-btn {
+  background: transparent;
+  border: 1px solid var(--dark);
+  color: var(--dark);
+}
+
+.buy-btn:hover {
+  background: var(--dark);
+  color: #fff;
+}
+
+    section {
+  border-bottom: 1px solid #eee;
+}
+
+    .product img {
+  transition: transform 0.4s ease;
+}
+
+.product:hover img {
+  transform: scale(1.08);
+}
+
+    .product {
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+    .contact-box strong {
+  color: var(--gold);
+}
+
+    .contact-section {
+  background: #f9f7f3;
+  padding: 70px 20px;
+}
+
+.contact-box {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+}
+
+.contact-box p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+    .buy-btn {
+  display: inline-block;
+  background: var(--dark);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+    .product {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-6px);
+}
+
+    body {
+  font-family: "Cairo", sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1px;
+}
+
+    body
+     {
+  font-family: 'Cairo', sans-serif;
+}
+ 
+.lang-select {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 999;
+}
+
+.lang-select select {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #c9a24d;
+  background: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+.lang-switch button:hover {
+  background: #0f2a1d;
+  color: #fff;
+}
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body
+    <header class="header">
+  <div class="logo-box">
+    <img src="images/logo.png" class="logo">
+    <h1 id="title">باكستاني ملبوسات</h1>
+  </div>
+
+  <nav class="nav">
+    <a href="#home">الرئيسية</a>
+    <a href="#men" id="menNav">رجال</a>
+    <a href="#women" id="womenNav">نساء</a>
+    <a href="#contact" id="contactNav">تواصل معنا</a>
+  </nav>
+</header>
+ {
+      font-family: 'Cairo', sans-serif;
+      background-color: #ffffff;
+      color: #222;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background-color: #f5f0e6;
+      padding: 30px 20px;
+      border-bottom: 1px solid #c9a24d;
+    }
+
+    .brand {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .brand h1 {
+      font-size: 56px;
+      color: #c9a24d;
+      letter-spacing: 3px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #222;
+      font-size: 18px;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #c9a24d;
+      left: 0;
+      bottom: -6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* ===== Sections ===== */
+    section {
+      padding: 80px 40px;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 50px;
+      color: #0f2a1d;
+    }
+
+    /* ===== Products ===== */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .product {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+      padding: 25px;
+      text-align: center;
+    }
+
+    .product-images {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product-images img {
+      width: 50%;
+      height: 300px;
+      object-fit: contain;
+      background-color: #f7f7f7;
+      border-radius: 12px;
+      padding: 10px;
+    }
+
+    .product-name {
+      margin: 20px 0 10px;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .sizes {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .sizes span {
+      border: 1px solid #c9a24d;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .buy-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      color: #c9a24d;
+    }
+
+    .buy-btn {
+      background: linear-gradient(135deg, #0f2a1d, #1f4d3a);
+      color: #fff;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .buy-btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* ===== Contact ===== */
+    .contact {
+      background-color: #f5f0e6;
+      text-align: center;
+      border-top: 1px solid #c9a24d;
+    }
+
+    .contact h2 {
+      color: #c9a24d;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .social {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .social a {
+      text-decoration: none;
+      color: #0f2a1d;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0f2a1d;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .brand h1 {
+        font-size: 40px;
+      }
+
+      .product img {
+        height: 360px;
+      }
+    }
+    @media (max-width: 600px) {
+  header h1 {
+    font-size: 32px;
+  }
+}
+
+    :root {
+  --gold: #ded570;
+  --dark: #0f2a1d;
+}
+
+  </style>
+  <style>
+    .whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: #fff;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.product {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.product img {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.product h3 {
+  margin: 15px 0 10px;
+  font-size: 20px;
+}
+
+.price {
+  color: #c9a24d;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.buy-btn {
+  margin-top: 10px;
+  background: #0f2a1d;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* للجوال */
+@media (max-width: 900px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}.offer-bar {
+  background: var(--gold);
+  color: #000;
+  text-align: center;
+  padding: 12px;
+  font-weight: 600;
+}
+
+</style>
+
+</head>
+<body>
+<div class="lang-select">
+  <select onchange="setLang(this.value)">
+    <option value="">🌍 اختر اللغة</option>
+    <option value="index-ar.html">عربي</option>
+    <option value="index-en.html">English</option>
+    <option value="index-ur.html">اردو</option>
+  </select>
+</div>
+
+
+  <header>
+    <div class="logo">
+  <img src="img/logo.png.png" alt="Pakistani Clothing Logo">
+</div>
+
+    <div class="brand">
+      <h1>باكستاني ملبوسات</h1>
+    </div>
+
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#men">رجال</a>
+      <a href="#women">نساء</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
+
+
+
+  <section id="men">
+    <h2 id="menTitle">قسم الرجال</h2>
+
+ <div class="products">
+
+  <div class="product">
+    <img src="img/images men1.jfif">
+    <h3>قميص وشلوار باكستاني</h3>
+    <span><strong>المقاس</strong> <small>s</small></span>
+    <div class="price">100 ريال قطري</div>
+  <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+
+  </div>
+
+  <div class="product">
+    <img src="img/images men2.jfif">
+    <h3>قميص وشلوار باكستاني</h3>
+    <span><strong>المقاس</strong> <small>M</small></span>
+    <div class="price">100 ريال قطري</div>
+ <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+  </div>
+
+  <div class="product">
+    <img src="img/images men3.jfif">
+    <h3>قميص وشلوار باكستاني</h3>
+    <span><strong>المقاس</strong> <small>XL</small></span>
+    <div class="price">100 ريال قطري</div>
+<a class="buy-btn"
+href="https://wa.me/97470148181?text=السلام عليكم، ابي اطلب هذا المنتج"
+target="_blank">
+اطلب الآن
+</a>
+
+  </div>
+
+  
+  <div class="product">
+    <img src="c:\Users\DELL\Desktop\images men 10.jfif">
+    <h3>قميص وشلوار باكستاني</h3>
+    <span><strong>المقاس</strong> <small>XL</small></span>
+    <div class="price">100 ريال قطري</div>
+   <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+  </div>
+ <div class="product">
+    <img src="c:\Users\DELL\Desktop\images men 6.jfif">
+    <h3>قميص وشلوار باكستاني</h3>
+    <span><strong>المقاس</strong> <small>XL</small></span>
+    <div class="price">100 ريال قطري</div>
+  <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+  </div>
+</div>
+
+  </section>
+
+<section id="women">
+ <h2 id="womenTitle">قسم النساء</h2>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="img/images men4.jfif">
+      <h3>قميص وشلوار نسائي</h3>
+
+  <span><strong>المقاس</strong> <small>M</small></span>
+
+      <div class="price">120 ريال قطري</div>
+    <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+    </div>
+
+    <div class="product">
+      <img src="img/images men 11.jfif">
+      <h3>قميص وشلوار نسائي</h3>
+<span><strong>المقاس</strong> <small>S</small></span>
+
+      <div class="price">120 ريال قطري</div>
+    <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+    </div>
+
+    <div class="product">
+      <img src="img/images men5.jfif">
+      <h3>قميص وشلوار نسائي</h3>
+<span><strong>المقاس</strong> <small>XL </small></span>
+    
+
+      <div class="price">120 ريال قطري</div>
+     <button class="buy-btn" id="buyText">اشترِ الآن</button>
+    </div>
+ <div class="product">
+      <img src="c:\Users\DELL\Desktop\images men5.jfif">
+      <h3>قميص وشلوار نسائي</h3>
+
+  <span><strong>المقاس</strong> <small>M</small></span>
+
+      <div class="price">120 ريال قطري</div>
+ <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+    </div>
+
+    <div class="product">
+      <img src="c:\Users\DELL\Desktop\images men 8.jfif">
+      <h3>قميص وشلوار نسائي</h3>
+<span><strong>المقاس</strong> <small>S</small></span>
+
+      <div class="price">120 ريال قطري</div>
+ <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+    </div>
+
+    <div class="product">
+      <img src="c:\Users\DELL\Desktop\images men 7.jfif">
+      <h3>قميص وشلوار نسائي</h3>
+<span><strong>المقاس</strong> <small>XL </small></span>
+    
+
+      <div class="price">120 ريال قطري</div>
+ <a 
+  href="https://wa.me/97470148181?text=مرحبا%20ابي%20اطلب%20قميص%20وشلوار%20باكستاني"
+  class="buy-btn"
+  target="_blank">
+  اشترِ الآن
+</a>
+    </div>
+  </div>
+  
+</section>
+
+  </section>
+<div class="offer-bar">
+  خصم 10٪ على أول طلب • لفترة محدودة
+</div>
+
+  <section id="contact" class="contact-section">
+  <h2 class="section-title">تواصل معنا</h2>
+
+  <div class="contact-box">
+    📞 واتساب: <strong>
+     <a href="https://wa.me/97477881520" target="_blank" class="contact-link">
+        97477881520
+      </a
+    </strong>
+    <p>📷 إنستغرام: <strong><a href="https://www.instagram.com/pakistani_dresse_qatar?igsh=MTczdmZuaTRwYzV3Yg==" target="_blank">
+      pakistani_dresse_qatar
+    </a></strong></p>
+    <p>📘 فيسبوك: <strong>Pakistani Malboos</strong></p>
+    <p>📍 الموقع: قطر</p>
+    
+  </div>
+  
+</section>
+
+
+<script>
+function setLang(lang) {
+  if (lang === "ar") {
+    document.documentElement.lang = "ar";
+    document.documentElement.dir = "rtl";
+
+    title.innerText = "ملبوس باكستاني";
+    menTitle.innerText = "قسم الرجال";
+    womenTitle.innerText = "قسم النساء";
+    buyText.innerText = "اشترِ الآن";
+  }
+
+  if (lang === "en") {
+    document.documentElement.lang = "en";
+    document.documentElement.dir = "ltr";
+
+    title.innerText = "Pakistani Malboos";
+    menTitle.innerText = "Men Section";
+    womenTitle.innerText = "Women Section";
+    buyText.innerText = "Buy Now";
+  }
+
+  if (lang === "ur") {
+    document.documentElement.lang = "ur";
+    document.documentElement.dir = "rtl";
+
+    title.innerText = "پاکستانی ملبوسات";
+    menTitle.innerText = "مردوں کا سیکشن";
+    womenTitle.innerText = "خواتین کا سیکشن";
+    buyText.innerText = "ابھی خریدیں";
+  }
+}
+</script>
+
+
+<a href="https://wa.me/97470148181" class="whatsapp-float" target="_blank">
+  💬
+</a>
+<script>
+function setLang(lang) {
+  document.querySelectorAll("[data-en]").forEach(el => {
+    el.innerText = el.getAttribute("data-" + lang);
+  });
+
+  if (lang === "ar" || lang === "ur") {
+    document.body.dir = "rtl";
+  } else {
+    document.body.dir = "ltr";
+  }
+}
+</script>
+<footer style="
+  text-align:center;
+  padding: 10px;px 20px;
+  font-size:12px;
+  letter-spacing:3px;
+  color:#888;">
+© 2026 Pakistani Clothing · Crafted with Elegance
+</footer>
+
+
+
+
+</body>
+
+</html>
+<footer>
+    © جميع الحقوق محفوظة - باكستاني ملبوسات
+  </footer>
